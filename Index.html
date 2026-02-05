@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voz Animal | Denúncia Anônima</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="Gemini_Generated_Image_renhiyrenhiyrenh-removebg-preview.png" alt="Logo Voz Animal" class="logo-img">
+                <span class="logo-text">VOZ<strong>ANIMAL</strong></span>
+            </a>
+            <span class="badge">Proteção 24h</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Sua denúncia pode <br><span class="highlight">salvar uma vida.</span></h1>
+            <p>Canal seguro, criptografado e 100% anônimo para relatar maus-tratos.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <section class="form-card">
+                <h2>Registrar Ocorrência</h2>
+                <form id="denunciaForm">
+                    <div class="input-group">
+                        <label for="tipo">O que está acontecendo?</label>
+                        <select id="tipo" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="abandono">Abandono</option>
+                            <option value="agressao">Agressão Física</option>
+                            <option value="confinamento">Confinamento inadequado</option>
+                            <option value="fome">Privação de comida/água</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="local">Onde está o animal?</label>
+                        <input type="text" id="local" placeholder="Rua, número, bairro e cidade" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="detalhes">Relato dos fatos</label>
+                        <textarea id="detalhes" rows="5" placeholder="Descreva o animal e a situação com detalhes..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-main">Enviar Denúncia Agora</button>
+                </form>
+            </section>
+
+            <aside class="info-sidebar">
+                <div class="card info-card">
+                    <h3>🛡️ Anonimato Garantido</h3>
+                    <p>Não rastreamos seu IP, localização ou dados pessoais. Sua segurança é nossa prioridade.</p>
+                </div>
+
+                <div class="card emergency-card">
+                    <h3>🚨 Emergências</h3>
+                    <p>Para casos de flagrante ou risco imediato de morte, ligue:</p>
+                    <div class="numbers">
+                        <span class="num">190</span>
+                        <span class="num">181</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Voz Animal | Sistema de Apoio à Proteção de Fauna</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
